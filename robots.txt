@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://2063539667-debug.github.io/promo/sitemap.xml
